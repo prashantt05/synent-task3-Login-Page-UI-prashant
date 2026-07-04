@@ -6,16 +6,6 @@ A modern and responsive **Glassmorphism Login Page** built using **HTML5** and *
 
 ## 🌐 Live Demo
 
-🚀 **View the project here**
-
-**🔗 # 🔐 Glassmorphism Login UI
-
-A modern and responsive **Glassmorphism Login Page** built using **HTML5** and **CSS3**. The project features a sleek dark theme with vibrant gradient elements, frosted glass effects, smooth hover animations, and a clean user interface.
-
----
-
-## 🌐 Live Demo
-
 🚀 **View the live project here:**
 
 ### 🔗 https://prashantt05.github.io/synent-task3-Login-Page-UI-prashant/
