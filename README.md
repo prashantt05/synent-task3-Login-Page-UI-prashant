@@ -16,13 +16,14 @@ A modern and responsive **Glassmorphism Login Page** built using **HTML5** and *
 
 ## 🌐 Live Demo
 
-🚀 **View the project here**
+🚀 **View the live project here:**
 
-**🔗 https://your-username.github.io/your-repository-name/**
+### 🔗 https://prashantt05.github.io/synent-task3-Login-Page-UI-prashant/
 
-> Replace the above link with your GitHub Pages URL after deployment.
+[![Live Demo](https://img.shields.io/badge/🚀%20Live%20Demo-Visit%20Project-FF1493?style=for-the-badge)](https://prashantt05.github.io/synent-task3-Login-Page-UI-prashant/)
 
 ---
+
 
 # 📸 Project Preview
 
