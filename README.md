@@ -298,7 +298,7 @@ This project is licensed under the MIT License.
 ### 📫 Connect with Me
 
 - GitHub: https://github.com/prashantt05
-- LinkedIn: https://linkedin.com/in/prashant-rajput
+- LinkedIn: https://www.linkedin.com/in/prashant-rajput-838291329/
 - Email: prashantt9405@gmail.com
 
 ---
